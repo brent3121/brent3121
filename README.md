@@ -5,7 +5,7 @@
 ## Featured projects
 | Project | What it is | Status |
 |---|---|---|
-| [**UniDorms.ph**](https://unidorms.ph) · [showcase](https://github.com/brent3121/unidorms-showcase) | Two-sided student-housing marketplace with ID-verified landlords, escrow payments and a Gemini listing-extraction pipeline. Built solo in about four months. | Launching soon |
+| [**UniDorms.ph**](https://unidorms.ph) · [showcase](https://github.com/brent3121/unidorms-showcase) | Two-sided student-housing marketplace with ID-verified landlords, an escrow flow designed for launch and a Gemini listing-extraction pipeline. Built solo in about four months. | Launching soon |
 | [**Deskboard**](https://github.com/brent3121/deskboard-showcase) | Local-first desktop board and planner for your second monitor, with Google Calendar sync. | In progress · v0.5.0 |
 
 > Source code for these products is private. The showcase repos cover features, architecture and demos.
