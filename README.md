@@ -1,6 +1,6 @@
 # Hi, I'm Patrick Brent Santiago 👋
 
-AI automation builder. I turn workflows into working AI systems by directing Claude Code and AI agents. Open to full-time and contract roles on teams building AI systems.
+AI automation builder in Quezon City, Philippines (UTC+8). I turn workflows into working AI systems by directing Claude Code and AI agents. Open to full-time and contract roles on teams building AI systems.
 
 ## Featured projects
 | Project | What it is | Status |
@@ -11,7 +11,7 @@ AI automation builder. I turn workflows into working AI systems by directing Cla
 > Source code for these products is private. The showcase repos cover features, architecture and demos.
 
 ## Stack
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white) ![Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757)
+![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white) ![Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757)
 
 ## How I work
 **Scope → Specify → Test → Ship.** I own the product decisions and the edge cases, like two students booking the same room. AI writes the code, and I check that it works.
