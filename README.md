@@ -5,7 +5,7 @@ AI automation builder in Quezon City, Philippines (UTC+8). I turn workflows into
 ## Featured projects
 | Project | What it is | Status |
 |---|---|---|
-| [**UniDorms.ph**](https://unidorms.ph) · [showcase](https://github.com/brent3121/unidorms-showcase) | Two-sided student-housing marketplace with ID-verified landlords. Built solo in about four months. | Parked while it waits on business registration |
+| [**UniDorms.ph**](https://unidorms.ph) · [showcase](https://github.com/brent3121/unidorms-showcase) | Two-sided student-housing marketplace with ID-verified landlords. Built solo in about four months. | Completed solo build |
 | [**Deskboard**](https://github.com/brent3121/deskboard-showcase) | Local-first desktop board and planner for your second monitor, with Google Calendar sync. | In progress · v0.5.0 |
 
 > Source code for these products is private. The showcase repos cover features, architecture and demos.
