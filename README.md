@@ -1,6 +1,6 @@
 # Hi, I'm Patrick Brent Santiago 👋
 
-**AI-first full-stack builder** in Quezon City, Philippines (UTC+8). I ship Next.js + Supabase products end to end: scope, spec, build with Claude Code, test, deploy. **Open to remote roles worldwide.**
+AI automation builder. I turn workflows into working AI systems by directing Claude Code and AI agents. Open to full-time and contract roles on teams building AI systems.
 
 ## Featured projects
 | Project | What it is | Status |
